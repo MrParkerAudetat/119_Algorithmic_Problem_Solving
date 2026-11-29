@@ -31,4 +31,13 @@ to help explain the assignment a little further and had it draft the functions a
 
 ## Instructor Comments
 
-[Reserved for instructor feedback.]
+### Quality Work
+
+- Both `recursive_total` and `iterative_total` apply the status rule, validate every visited node, and preserve the source data. The tests check the expected total independently, nested and empty groups, included and excluded entries, malformed records, and data preservation.
+- The program clearly presents the selected fundraiser total with units and reports the same result from the explicit-stack traversal. The README explains the rule and the difference between recursion and a stack.
+- AI and supplied starter/support use are disclosed clearly, including that AI drafted functions and tests and that you then reviewed, changed, and ran them.
+
+### Suggested Improvements
+
+- **C3 — Work Productively:** The submission runs and tests pass, but no AL06 progress or final submission commits are visible in this repository snapshot. Include the required progress history with the submitted repository next time.
+- Make the contribution note more specific than “added and removed lines”: name one behavior you changed and one test result you used to verify it. This will make your own contribution easier to distinguish from the AI-generated draft.

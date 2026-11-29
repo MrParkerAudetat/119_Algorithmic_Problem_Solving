@@ -23,3 +23,16 @@ py -3.14 test_assignment.py
 ## AI Assistance
 
 I used the built-in AI to help explain, draft, and helped me go over the code to check for anything I may have missed. While doing the code, I changed a variable and a statement. The variable it gave me was "middle", I changed it to "mid". It also recommended I used an if statement next to "comparison < 0:", I decided to change that to an else if statement. These two changes were made in the main.py file.
+
+## Instructor Comments
+
+### Quality Work
+
+- Both search functions meet the required result and trace contracts. The tests cover empty and singleton inputs, endpoints, missing IDs, repeated categories, and unchanged ticket data.
+- The application shows readable found and missing results, teaching traces, and the deliberate wrong-order binary-search example. The README explains the ordering precondition, view-relative positions, duplicate policy, and the cost of preparing a sorted view.
+- AI assistance and the two code changes are disclosed.
+
+### Suggested Improvements
+
+- **C3 — Work Productively:** The submission runs and tests pass, but no AL04 baseline/final progress commits are visible in this repository snapshot. Include the assignment's staged commit history with the submitted repository next time.
+- Make the contribution statement more specific by naming the functions and tests you personally wrote or verified, rather than saying you did everything apart from the AI assistance.

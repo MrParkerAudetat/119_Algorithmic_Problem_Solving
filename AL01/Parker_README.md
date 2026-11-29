@@ -91,6 +91,13 @@ Finally, all three of us ran the program, tested it, and reviewed the results as
 
 ## Instructor Comments
 
+### Quality Work
+- The `>= 2` boundary repair matches the stated follow-up rule, and the shared age helper keeps both policy versions consistent.
+- Your tests cover meaningful validation cases and compare changed and preserved results between the Tuesday and Thursday policies.
+
+### Suggested Improvements
+- **Critical handoff process:** Before continuing after a partner switch, commit and push the agreed implementation, then pull the latest version into the next working copy. Keep the shared and personal copies synchronized; do not let an unintended code fork persist through later handoffs or submission.
+- The AL01 logic matches the partner copies, but your local `main.py` and test file use a package-qualified `ticket_data` import that does not match the files beside them. This is treated as a local-instantiation/import issue and does not reduce the score; keep imports consistent with the submitted layout and verify the personal copy before submitting.
 
 
 

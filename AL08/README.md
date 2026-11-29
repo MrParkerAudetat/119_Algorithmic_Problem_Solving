@@ -42,4 +42,14 @@ On Tuesday I had AI help go over everything in the folder and help draft an MD f
 ### Thursday
 On Thursday I had AI go over the assignment to help me catch up on what we were supposed to do and how to do it since I was not around for lecture due to poor sleep the night prior.
 
-[Reserved for instructor feedback.]
+### Quality Work
+
+- Your model description correctly treats rooms as nodes and direct passages as two-way connections. The broken-and-repaired copy check finds the unknown room without changing the original graph.
+- The BFS, DFS, and route results match the supplied fixture: eleven rooms are reached, 26 adjacency entries are examined, and blocking Office yields the expected route to Loading. The focused tests and default app run passed.
+- You disclose the AI support by stage and identify a concrete change; the model check provides evidence that the suggested broken-room case was tested.
+
+### Suggested Improvements
+
+- **Critical paired handoff:** Commit and push the agreed shared version before each partner handoff, then have the next person pull it before continuing. Verify that personal copies remain synchronized so the team does not continue from divergent code.
+- Add explicit traversal tests for a disconnected start and an invalid start, and put the purpose docstrings at the start of each required function (`breadth_first` currently has a string after its body; `depth_first` has no active docstring).
+- Add a brief model limitation to your README: this graph measures hops, not distance or travel time, and Annex is valid even though it is disconnected. In `AL08.md`, change “26 rooms” to “26 adjacency entries” (13 two-way connections); the supplied graph has 12 rooms.

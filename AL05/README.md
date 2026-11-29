@@ -32,4 +32,15 @@ identified an ineffective input-preservation assertion and then helped me fix it
 ## File Assistance
 I did use the AL05 starter and support modules that were given out. I copied my personal AL04 search functions into the local search module instead of using the recovery code.
 
-## Instructor comments:
+## Instructor Comments
+
+### Quality Work
+
+- `insertion_sort` is stable, returns a new list while preserving record identity, and reports the required comparison count, shift count, and per-insertion trace. The focused tests cover ties, multiple input orders, boundaries, and source preservation.
+- `build_views` keeps the age-ordered display and ID-ordered search views distinct. The application demonstrates found and missing lookups, the deliberately wrong view, the threshold change, and the empty selection.
+- The README explains the one-request versus repeated-request tradeoff, view storage and rebuilding, record sharing, and stability. AI and supplied-file assistance are disclosed, including the corrected input-preservation check.
+
+### Suggested Improvements
+
+- **C3 — Work Productively:** The submission runs and tests pass, but no AL05 baseline/integration progress commits are visible in this repository snapshot. Include the Tuesday/Thursday progress history with the submitted repository next time.
+- In future contribution notes, identify one or two implementation decisions you made yourself (in addition to describing AI assistance) so your individual work is easier to distinguish.
