@@ -2,7 +2,7 @@
 
 Name: [Parker A]
 Partner(s): [Jonah, Aiden]
-My contribution: [I was the navigator since I was not a contributor on the repository due to me being absent and they forgot to do that. I helped the driver go through the steps listed on the AL07 strategy and help them figure out where they were supposed to go next. ]
+My contribution: [I was the navigator since I was not a contributor on the repository due to me being absent and they forgot to do that. I helped the driver go through the steps listed on the AL07 strategy and helped them figure out where they were supposed to go next. ]
 
 ## Run
 

@@ -2,7 +2,7 @@
 
 Name: [Parker]
 Chosen application: [Fundraiser tracker]
-My contribution: [I ran the tests, added and removed lines of code, and ran the tests to see if the application worked properly.]
+My contribution: [I ran the tests, added and removed lines of code (BE MORE SPECIFIC), and ran the tests to see if the application worked properly.]
 
 ## Run
 
@@ -27,7 +27,7 @@ not included). The supplied fundraiser total is $80 dollars.
 ## Assistance
 
 I used the supplied starter and support modules that were provided. I also used AI
-to help explain the assignment a little further and had it draft the functions and tests. I then had the AI give me the code where I then copied it down. I went back through main.py and made schanges to the code that the AI gave me after I started to understand it more. A lot of the changes really came down to shortening lines of code to make it look better and changing names. I did have AI tell me which application was the more simpler of the 3 and it suggested Fundraiser. So while I did choose the one the AI gave me, it was because I decided to go with the more simpler one.
+to help explain the assignment a little further and had it draft the functions and tests. I then had the AI give me the code where I then copied it down. I went back through main.py and made changes to the code that the AI gave me after I started to understand it more. A lot of the changes really came down to shortening lines of code (BE MORE SPECIFIC) to make it look better and changing names. I did have AI tell me which application was the more simpler of the 3 and it suggested Fundraiser. So while I did choose the one the AI gave me, it was because I decided to go with the more simpler one.
 
 ## Instructor Comments
 
