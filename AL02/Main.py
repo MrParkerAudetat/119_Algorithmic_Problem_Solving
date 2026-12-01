@@ -64,8 +64,7 @@ def main():
     validate_book_ids(BOOKS)
     index = build_index(BOOKS)
 
-    for book in BOOKS:
-        book_id = book["id"]
+    for book_id in [book["id"] for book in BOOKS] + ["B99"]:
         scan_result = find_Book(BOOKS, book_id)
         index_result = indexed_lookup(index, book_id)
         print("Looking up", book_id)
