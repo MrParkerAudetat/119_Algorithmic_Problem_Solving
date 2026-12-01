@@ -9,7 +9,7 @@ Overview for Team:
 - Presentation separates display formatting cleanly from algorithmic filtering.
 """
 
-from Algorithm_Problem_Solving_Assignment_01.ticket_data import TICKETS
+from ticket_data import TICKETS
 import console_style as style
 
 # Specification constants for allowed categorical values

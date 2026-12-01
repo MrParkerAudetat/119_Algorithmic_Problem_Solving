@@ -16,7 +16,7 @@ from main import (
     select_follow_up,
     meets_follow_up_age,
 )
-from Algorithm_Problem_Solving_Assignment_01.ticket_data import TICKETS
+from ticket_data import TICKETS
 
 
 def test_validation_rules():
