@@ -31,4 +31,13 @@ Keep these brief in your own words. Detailed evidence stays in your app and test
 
 ## Instructor Comments
 
-[Reserved for instructor feedback.]
+### Quality Work
+
+- The ranking and digest functions implement the assignment contracts, and the app and tests pass at stage 3. The tests check expected baseline and weighted results, tie-breaking, input-order invariance, missing tags, unchanged source data, and the title-only digest change.
+- Your stage 3 output makes the two independent changes observable: removing LR013's tags changes the recommendations, while editing only its title changes the digest but not recommendation IDs or scores.
+- You disclose partner and AI assistance and identify concrete work and revisions, including the corrected title-only test and additional checks.
+
+### Suggested Improvements
+
+- Correct the ranking note: with equal weights, LR002 and LR003 tie at the cutoff, and ascending ID selects LR002. With queues weighted more heavily, their scores differ and LR003 replaces LR002; the ID tie-break is not why that weighted result changes.
+- Clarify the limitation note: tags are local topic labels, not measures of resource quality. The digest covers only the selected local metadata fields (ID, title, URL, and tags); it does not verify the live page, source authenticity, or recommendation quality. Replace “That digest did and does not verify the live change” with this precise distinction.
