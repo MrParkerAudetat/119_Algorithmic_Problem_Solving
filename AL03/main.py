@@ -4,6 +4,7 @@ from collections import deque
 from ticket_display import display_state, display_tickets
 
 def build_registry(records):
+    """Build an ID-keyed registry of independent ticket copies."""
     registry = {}
 
     for ticket in records:
@@ -28,7 +29,7 @@ def indexed_lookup(registry, ticket_id):
     return registry.get(ticket_id)
 
 def update_priority(registry, ticket_id, new_priority):
-    """Update the priority of a ticket in the registry and the original records list."""
+    """Update the priority of a ticket in the registry."""
     if ticket_id not in registry:
         return False
     registry[ticket_id]["priority"] = new_priority;
@@ -183,8 +184,64 @@ def main():
     category = "parking"
     if category not in SUPPORTED_CATEGORIES:
         print(f"\nUnsupported category: {category}")
-  
+
+    state = {
+        "registry": registry,
+        "pending": deque(),
+        "undo": [],
+    }
+
+    enqueue_ticket(state, "T301")
+    enqueue_ticket(state, "T302")
+    pending_records = [state["registry"][ticket_id] for ticket_id in state["pending"]]
+    display_tickets("Tickets waiting", pending_records)
+
+    print("\nDuplicate T301 accepted:", enqueue_ticket(state, "T301"))
+    print("Unknown T999 accepted:", enqueue_ticket(state, "T999"))
+    print("Completed T306 accepted:", enqueue_ticket(state, "T306"))
+
+    print("\nProcessed:", process_next(state))
+    print("Processed:", process_next(state))
+    display_state("After processing", state)
+
+    print("\nUndid:", undo_process(state))
+    display_state("After undo", state)
+
+    repair_state = {
+        "registry": build_registry(TICKETS),
+        "pending": deque(["T301", "T999", "T302", "T998"]),
+        "undo": [],
+    }
+
+    display_state("Before queue repair", repair_state)
+    repaired, removed = repair_queue(
+        repair_state["registry"], repair_state["pending"]
+    )
+
+    repair_state["pending"] = repaired
+    print("Unavailable requests removed:", removed)
+    display_state("After queue repair", repair_state)
+
+    print("\nCancel pending T301:", cancel_ticket(repair_state, "T301"))
+    print("Cancel non-pending T304:", cancel_ticket(repair_state, "T304"))
+    print("Cancel completed T306:", cancel_ticket(repair_state, "T306"))
+    display_state("Post-cancellation", repair_state)
+
+    report_state = {
+        "registry": build_registry(TICKETS),
+        "pending": deque(),
+        "undo": [],
+    }
+
+    saved_report = filter_by_category(report_state["registry"], "account")
+    update_priority(report_state["registry"], "T301", "high")
+    cancel_ticket(report_state, "T304")
+
+    display_tickets("Saved account report", saved_report)
+    display_tickets(
+        "Current account tickets",
+        filter_by_category(report_state["registry"], "account")
+    )
+
 if __name__ == "__main__":
     main()
-
-# Insert below under category but above the main function call.

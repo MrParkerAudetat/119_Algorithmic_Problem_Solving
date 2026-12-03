@@ -51,13 +51,24 @@ def self_check():
     assert filter_by_category(registry, "parking") == []
 
     # Queue repair
-    repaired, removed = repair_queue(
-        registry,
-        ["T301", "T999", "T302", "T998"]
-    )
+    pending = deque(["T301", "T999", "T302", "T998"])
+    original_registry = {key: ticket.copy() for key, ticket in registry.items()}
+
+    repaired, removed = repair_queue(registry, pending)
 
     assert repaired == deque(["T301", "T302"])
     assert removed == ["T999", "T998"]
+    assert pending == deque(["T301", "T999", "T302", "T998"])
+    assert registry == original_registry
+    assert repaired is not pending
+
+    assert repair_queue(registry, deque()) == (deque(), [])
+    assert repair_queue(registry, deque(["T301", "T302"])) == (
+        deque(["T301", "T302"]), []
+    )
+    assert repair_queue(registry, deque(["T999", "T998"])) == (
+        deque(), ["T999", "T998"]
+    )
 
     # Cancel ticket
     pending = deque(["T301", "T302"])
@@ -147,8 +158,32 @@ def test_saved_report():
         assert state["registry"]["T301"]["priority"] == "high"
         assert TICKETS[0]["priority"] == "normal"
 
+def test_rejected_actions():
+    from copy import deepcopy
+
+    state = {
+        "registry": build_registry(TICKETS),
+        "pending": deque(),
+        "undo": [],
+    }
+    assert enqueue_ticket(state, "T302")
+    assert process_next(state) == "T302"
+    assert enqueue_ticket(state, "T301")
+
+    for action, ticket_id in [
+        (enqueue_ticket, "T301"),
+        (enqueue_ticket, "T999"),
+        (enqueue_ticket, "T302"),
+        (cancel_ticket, "T999"),
+        (cancel_ticket, "T302"),
+    ]:
+        before = deepcopy(state)
+        assert action(state, ticket_id) is False
+        assert state == before
+
 if __name__ == "__main__":
     self_check()
     test_processing_and_undo()
     test_saved_report()
+    test_rejected_actions()
     print("Checks passed.")
