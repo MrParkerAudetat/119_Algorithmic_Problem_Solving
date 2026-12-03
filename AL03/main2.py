@@ -1,6 +1,6 @@
 """Demonstrate ticket lookup, updates, filtering, queue repair, and cancellation."""
 
-from ticket_data import TICKETS
+from Ticket_data import TICKETS
 from main import (
     build_registry,
     list_scan,
