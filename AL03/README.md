@@ -76,7 +76,7 @@ Copilot helped explain the program, fix display and main2.py errors (though I ty
 
 - **Critical handoff process:** As I mentioned previously, before continuing after a partner switch, commit and push the agreed implementation, then pull the latest version into the next working copy. Keep the shared and personal copies synchronized; do not let an unintended code fork persist through later handoffs or submission.
 
-  - I have made sure that the shared and personal copies are synchronized.
+  - When we edited our code in our own personal files but then edited the files in Github, hence why there is no commit, push, or pull history. Which was not how we were expected to do it.
 
 
 - The import names also differ in capitalization (`Ticket_data.py` versus `ticket_data.py`). Windows may hide this difference, but other environments may not. Keep module names consistent; this portability concern is separate from the functional issues above and was not the basis for the score deductions.
@@ -86,4 +86,4 @@ Copilot helped explain the program, fix display and main2.py errors (though I ty
 
 - **Next steps:** Reconcile this copy with the agreed, tested AL03 version; ensure the application and tests use the same synchronized files; run `py -3.14 test_demo.py`; and update the README so its commands and contribution notes match the verified submission.
 
-  - I reconciled this copy with the agreed and tested AL03 version, renamed the test file to `test_assignment.py`, ran it successfully, and updated the run commands and contribution notes.
+  - I renamed the test file to `test_assignment.py`, ran it successfully, and updated the run commands and contribution notes.
