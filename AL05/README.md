@@ -1,7 +1,7 @@
 # AL05: Filter, Sort, and Search Pipeline
 
 Name: [Parker]
-My contribution: [Since this was an individual assignment, I did all the work outside of the help that the AI gave me.]
+My contribution: [In main.py, I added the display and search outputs for the empty 8-day selection. I also ran the program and tests to ensure that they ran successfully.]
 
 ## Run
 
@@ -44,3 +44,8 @@ I did use the AL05 starter and support modules that were given out. I copied my 
 
 - **C3 — Work Productively:** The submission runs and tests pass, but no AL05 baseline/integration progress commits are visible in this repository snapshot. Include the Tuesday/Thursday progress history with the submitted repository next time.
 - In future contribution notes, identify one or two implementation decisions you made yourself (in addition to describing AI assistance) so your individual work is easier to distinguish.
+
+## Resubmission Notes
+* I worked on AL05 in a seperate repository because that repo is where all my unfinished work and notes go. I then copied the files into the folder that I use to upload all my finished work. I am sorry about that, I was not thinking that progress history needed to be shown as well. I unfortunately do not have a link to the repo that contained the work since I deleted it once this assignment was finished.
+
+* Contribution now properly lists what I did instead of being vague.
