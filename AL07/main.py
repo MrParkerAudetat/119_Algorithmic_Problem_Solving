@@ -1,7 +1,7 @@
 """Optional AL07 scaffold: Tuesday payment choices, Thursday saved answers."""
 
-from AL07.investigation_support import validate_change
-from AL07.investigation_display import run
+from investigation_support import validate_change
+from investigation_display import run
 
 ENABLE_MEMOIZATION = True  # Change to True after Thursday's helper works.
 
