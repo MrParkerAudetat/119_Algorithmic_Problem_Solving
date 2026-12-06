@@ -60,3 +60,7 @@ On Thursday I had AI go over the assignment to help me catch up on what we were 
 - Like many times before this I worked on it in a seperate repo which is why there is no clear handoff history. 
 
 - AL08.md file just contained my thoughts for what I thought we were supposed to do for that day (Tuesday). 
+
+- AI helped me go through the feedback and add test for disconnected and invalid travel starts. As well as placing both BFS and DFS purpose docstrings correctly. I typed the code the AI suggested, ran the tests and applications after the changes/additions were added.
+
+- By "I did my work on Thursday", I meant I worked on the assigned case-A restriction that had "Office" blocked, and checked the expected route to "Loading". I also changes `TEST = 2` -> `TEST = 3`, and changed `Stage = 2` -> `Stage = 3`.
