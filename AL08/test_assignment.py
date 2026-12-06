@@ -38,8 +38,23 @@ def test_traversals():
     assert dfs_order == ["A", "B", "C"]
     assert [step["processed"] for step in dfs_trace] == dfs_order
     assert dfs_edges == 4
-    # Assert expected orders, no repeated processing, four adjacency entries,
-    # and source preservation using both functions.
+
+    for traversal in [breadth_first, depth_first]:
+        order, trace, edges = traversal(tiny, "D")
+        assert order == ["D"]
+        assert trace == [ 
+            {"processed": "D", "pending": [], "seen": ["D"]}
+        ]
+        assert edges == 0
+
+        try:
+            traversal(tiny, "Missing")
+        except ValueError:
+            pass
+        else:
+            raise AssertionError("Expected ValueError for missing node")
+
+
     assert tiny == original
 
 

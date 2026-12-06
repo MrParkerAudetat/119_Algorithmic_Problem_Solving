@@ -53,3 +53,10 @@ On Thursday I had AI go over the assignment to help me catch up on what we were 
 - **Critical paired handoff:** Commit and push the agreed shared version before each partner handoff, then have the next person pull it before continuing. Verify that personal copies remain synchronized so the team does not continue from divergent code.
 - Add explicit traversal tests for a disconnected start and an invalid start, and put the purpose docstrings at the start of each required function (`breadth_first` currently has a string after its body; `depth_first` has no active docstring).
 - Add a brief model limitation to your README: this graph measures hops, not distance or travel time, and Annex is valid even though it is disconnected. In `AL08.md`, change “26 rooms” to “26 adjacency entries” (13 two-way connections); the supplied graph has 12 rooms.
+
+## Resubmission Comments
+- Graph measures hops, not the physical distance or time traveled. Annex is a room that exists, but it is disconnected from the entrance.
+
+- Like many times before this I worked on it in a seperate repo which is why there is no clear handoff history. 
+
+- AL08.md file just contained my thoughts for what I thought we were supposed to do for that day (Tuesday). 
