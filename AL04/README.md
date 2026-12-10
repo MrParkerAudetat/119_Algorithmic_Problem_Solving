@@ -3,7 +3,6 @@
 Name: [Parker]
 My contribution: [Since this was an individual assignment, I did everything besides what the AI did which is explained down in the AI assistance section.]
 
-
 ## Run
 
 py -3.14 main.py
@@ -22,7 +21,7 @@ py -3.14 test_assignment.py
 
 ## AI Assistance
 
-I used the built-in AI to help explain, draft, and helped me go over the code to check for anything I may have missed. While doing the code, I changed a variable and a statement. The variable it gave me was "middle", I changed it to "mid". It also recommended I used an if statement next to "comparison < 0:", I decided to change that to an else if statement. These two changes were made in the main.py file.
+I used the built-in AI to help explain, draft, and helped me go over the code to check for anything I may have missed. 
 
 ## Instructor Comments
 
@@ -35,4 +34,11 @@ I used the built-in AI to help explain, draft, and helped me go over the code to
 ### Suggested Improvements
 
 - **C3 — Work Productively:** The submission runs and tests pass, but no AL04 baseline/final progress commits are visible in this repository snapshot. Include the assignment's staged commit history with the submitted repository next time.
+
 - Make the contribution statement more specific by naming the functions and tests you personally wrote or verified, rather than saying you did everything apart from the AI assistance.
+
+## Resubmission comments
+* In the main.py file, I edited the `binary_search` definition by renaming `middle` to
+`mid`. Also, instead of using an `if` statement next to `comparison < 0:`, I decided to use an `else if` (elif) statement instead. I also ran the tests for `main.py` and `test_assignment`, to make sure that the tests passed successfully. As of the time I am doing this resubmission, I do not remember what else I did.
+
+* I do not what happened this time around but I will make sure the staged commit history is included with the submitted repository.

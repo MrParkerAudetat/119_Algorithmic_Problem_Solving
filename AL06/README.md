@@ -41,3 +41,8 @@ to help explain the assignment a little further and had it draft the functions a
 
 - **C3 — Work Productively:** The submission runs and tests pass, but no AL06 progress or final submission commits are visible in this repository snapshot. Include the required progress history with the submitted repository next time.
 - Make the contribution note more specific than “added and removed lines”: name one behavior you changed and one test result you used to verify it. This will make your own contribution easier to distinguish from the AI-generated draft.
+
+## Resubmission Comments
+* I ran the tests, shortened a conditional that the AI recommended in the recursive_total function to one line so it was easier for me to understand. I ran the program and the tests to see if the application worked properly.
+
+* I worked on AL06 in a seperate repository because that repo is where all my unfinished work and notes go. I then copied the files into the folder that I use to upload all my finished work. I am sorry about that, I once again was not thinking that progress history needed to be shown as well. I also do not have a link to the repo that contained the work since I deleted it once this assignment was finished.

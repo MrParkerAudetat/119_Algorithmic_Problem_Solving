@@ -1,9 +1,11 @@
 """Demonstrate ticket lookup, updates, filtering, queue repair, and cancellation."""
 
+from collections import deque
+
 from ticket_data import TICKETS
 from main import (
     build_registry,
-    list_scan,
+    scan_lookup,
     indexed_lookup,
     update_priority,
     filter_by_category,
@@ -20,7 +22,7 @@ def main():
 
     # Lookup examples
     print("List scan lookup for T301:")
-    print(list_scan(TICKETS, "T301"))
+    print(scan_lookup(TICKETS, "T301"))
     print()
 
     print("Indexed lookup for T301:")
@@ -74,6 +76,7 @@ def main():
     state = {
         "registry": registry,
         "pending": pending,
+        "undo": [],
     }
 
     repaired, removed = repair_queue(
@@ -88,41 +91,24 @@ def main():
     print()
 
     # Cancellation
-    history = []
-
     print("Cancel pending ticket T301:")
-    cancel_ticket(
-        registry,
-        state["pending"],
-        history,
-        "T301"
-    )
+    cancel_ticket(state, "T301")
 
     print("Pending:")
     print(state["pending"])
     print("History:")
-    print(history)
+    print(state["undo"])
     print()
 
     print("Cancel open ticket not in pending (T304):")
-    cancel_ticket(
-        registry,
-        state["pending"],
-        history,
-        "T304"
-    )
+    cancel_ticket(state, "T304")
 
     print("History:")
-    print(history)
+    print(state["undo"])
     print()
 
     print("Attempt to cancel completed ticket T306:")
-    success = cancel_ticket(
-        registry,
-        state["pending"],
-        history,
-        "T306"
-    )
+    success = cancel_ticket(state, "T306")
 
     print(success)
     print()
@@ -141,12 +127,8 @@ def main():
         "high"
     )
 
-    cancel_ticket(
-        fresh_registry,
-        [],
-        [],
-        "T304"
-    )
+    fresh_state = {"registry": fresh_registry, "pending": deque(), "undo": []}
+    cancel_ticket(fresh_state, "T304")
 
     print("Saved report:")
     print(saved_report)
@@ -154,7 +136,7 @@ def main():
 
     print("Live registry:")
     print(fresh_registry["T301"])
-    print(fresh_registry["T304"])
+    print("T304 remains in live registry:", "T304" in fresh_registry)
 
 
 if __name__ == "__main__":

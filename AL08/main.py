@@ -13,6 +13,7 @@ MY_RESTRICTION = "A"  # Set this to your instructor-issued case in your personal
 
 # TUESDAY — Complete each algorithm separately on the fresh common fixture.
 def breadth_first(graph, start):
+    """Return BFS order, trace snapshots, and adjacency entries examined."""
     validate_request(graph, start)
     queue = deque([start])
     discovered = {start}
@@ -28,7 +29,6 @@ def breadth_first(graph, start):
                 discovered.add(neighbor)
                 queue.append(neighbor)
         record_step(trace, node, queue, discovered)
-    """Return BFS order, independent snapshots, and adjacency entries examined."""
     return order, trace, edge_examined
     # validate_request(graph, start)
     # Begin a deque with start and a discovered set containing start.
@@ -42,6 +42,7 @@ def breadth_first(graph, start):
 
 
 def depth_first(graph, start):
+    """Return DFS order, trace snapshots, and adjacency entries examined."""
     validate_request(graph, start)
     stack = [start]
     visited = set()

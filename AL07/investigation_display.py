@@ -1,9 +1,9 @@
 """Supplied human-readable reports and Thursday-only command-line wiring."""
 
 import argparse
-from AL07.coin_cases import CASES
-from AL07.console_style import print_color
-from AL07.investigation_support import exhaustive_change, uncached_fibonacci, cached_fibonacci, validate_n
+from coin_cases import CASES
+from console_style import print_color
+from investigation_support import exhaustive_change, uncached_fibonacci, cached_fibonacci, validate_n
 
 
 def describe_payment(payment):
