@@ -42,4 +42,15 @@ understand your work; detailed results stay in the app/tests.
 
 ## Instructor Comments
 
-[Reserved for instructor feedback.]
+### Quality Work
+
+- Both badge-scan approaches produce the required first-repeat order, and the set-based approach tracks seen and already-reported IDs separately.
+- The route implementation uses breadth-first search and reconstructs permitted paths. The ranking repair scores the full tag union, considers all candidates before applying the limit, and produces the expected shortlist and weighted scores.
+- Your notes explain the scan-versus-set time and storage tradeoff, the fewest-hop objective and its limitation, and why a high tag score does not prove resource quality.
+
+### Suggested Improvements
+
+- Strengthen the tests with exact expected outcomes. In Task A, add triple-repeat and same/different-name identity cases. In Task B, compare complete paths and verify each consecutive connection, blocked-area exclusions, and blocked-input preservation. In Task C, assert the expected IDs and numeric scores; the current truthiness assertions do not check either, and the boundary/preservation test is unfinished.
+- Complete the Task C repair note: the `H0` ending is incomplete, and the note does not include the requested independent score/check. State one result such as H04 = 3/5 = 0.6 or H05 = 4/8 = 0.5 and how it confirms the union denominator.
+- The run commands in this template fail when executed from `Final_Part_1` because the task files import `Final_Part_1.*`. Use imports consistent with the assignment’s same-folder layout, then rerun the documented commands from that folder.
+- Expand the assistance note to identify what the practice/reference files and AI contributed and what you checked or changed after using them. Save the completed student notes as `README.md` in the submission folder.
